@@ -52,7 +52,7 @@ limited body area for a regression or a same-category alternative.
 See [`docs/data-model.md`](docs/data-model.md) for the full schema. Short
 version: everything lives in the **`zenith_fit`** Postgres schema in the
 shared Supabase project `isaly-apps-prod` — the same project used by
-`happy-hen-history`, `plant-care-assistant`, `calorie_tracker`,
+`happy-hen-history`, `plant-care-assistant`, `isaly-food`,
 `instant-job-insight` and `study-buddy-planner`, each isolated in its own
 schema. RLS restricts every table to `user_id = auth.uid()` (or `id =
 auth.uid()` for `profiles`).

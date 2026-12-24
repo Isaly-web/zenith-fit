@@ -2,7 +2,7 @@
 
 All tables live in the Postgres schema **`zenith_fit`** in the shared Supabase
 project `isaly-apps-prod` (the same project `happy-hen-history`,
-`plant-care-assistant`, `calorie_tracker`, `instant-job-insight` and
+`plant-care-assistant`, `isaly-food`, `instant-job-insight` and
 `study-buddy-planner` use). The schema is chosen instead of `public` for the
 same reason as `plant-care-assistant`: it keeps Zenith Fit AI fully isolated
 from other Isaly apps' tables (e.g. `public.profiles` and
